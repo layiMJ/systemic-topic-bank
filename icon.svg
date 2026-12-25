@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#8a1538"/>
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="8"/>
+  <g transform="translate(256 256) rotate(-45)">
+    <defs>
+      <clipPath id="leftHalf">
+        <rect x="-200" y="-100" width="195" height="200"/>
+      </clipPath>
+      <clipPath id="rightHalf">
+        <rect x="5" y="-100" width="195" height="200"/>
+      </clipPath>
+    </defs>
+    <rect x="-169" y="-74" width="338" height="148" rx="74" fill="#f093ae" clip-path="url(#leftHalf)"/>
+    <rect x="-169" y="-74" width="338" height="148" rx="74" fill="#ffffff" clip-path="url(#rightHalf)"/>
+    <rect x="-128" y="-51" width="107" height="19" rx="9.5" fill="#ffffff" fill-opacity="0.43"/>
+    <rect x="21" y="-51" width="107" height="19" rx="9.5" fill="#8a1538" fill-opacity="0.12"/>
+  </g>
+</svg>

@@ -1,4 +1,5 @@
-{  "name": "Systemic Pharmacology Quiz",
+{
+  "name": "Systemic Pharmacology Quiz",
   "short_name": "Pharm Quiz",
   "description": "Interactive exam-style quiz on systemic pharmacology for medical students. Covers nervous system, endocrine, antimicrobial, anticancer, blood, gastrointestinal and respiratory drugs with practice mode, timed exams, explanations and saved progress.",
   "lang": "en",
